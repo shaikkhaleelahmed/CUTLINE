@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101219">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="An offline Fearless Draft workspace. Inspect opponent history, compare one-game bans and plan legal lineups across a best of five.">
+  <title>Cutline · Fearless Draft</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="engine/data.js" defer></script>
+  <script src="engine/coach.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#workspace" class="skip">Skip to workspace</a>
+  <header class="topbar">
+    <div class="frame mast">
+      <div class="brand"><span aria-hidden="true" class="blades"></span>CUTLINE</div>
+      <nav id="tabs" aria-label="Coaching tools"></nav>
+      <div id="tools" class="tools"></div>
+    </div>
+  </header>
+  <main class="frame" id="workspace" tabindex="-1">
+    <section id="series" aria-label="Best of five series"></section>
+    <section id="tray" aria-label="One-game bans"></section>
+    <section id="content" aria-label="Analysis"><p>Preparing the series…</p></section>
+    <footer id="footer"></footer>
+  </main>
+  <dialog id="pop" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="file" accept="application/json,.json" hidden>
+  <noscript>Enable JavaScript to use the offline draft workspace.</noscript>
+</body>
+</html>
