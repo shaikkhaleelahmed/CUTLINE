@@ -1,0 +1,51 @@
+game,team,role,champion,bans,alternatives
+1,Northstar,Top,Renekton,,Renekton|Gnar|K'Sante|Rumble|Camille|Aatrox|Sion|Ornn|Gragas|Jax|Jayce|Gwen|Kennen|Poppy|Ambessa|Malphite
+1,Northstar,Jungle,Vi,,Vi|Sejuani|Maokai|Wukong|Nocturne|Viego|Lee Sin|Jarvan IV|Xin Zhao|Skarner|Trundle|Gragas|Ivern|Poppy|Zyra
+1,Northstar,Mid,Orianna,,Orianna|Ahri|Taliyah|Azir|Viktor|Zoe|Syndra|Ryze|Sylas|Akali|LeBlanc|Galio|Aurora|Yone|Jayce|Cassiopeia
+1,Northstar,Bot,Kai'Sa,,Ezreal|Kai'Sa|Jinx|Caitlyn|Varus|Ashe|Jhin|Aphelios|Zeri|Xayah|Lucian|Kalista|Sivir|Miss Fortune|Senna
+1,Northstar,Support,Rakan,,Rakan|Leona|Thresh|Nautilus|Renata Glasc|Braum|Alistar|Rell|Poppy|Nami|Bard|Karma|Lulu|Tahm Kench|Maokai|Senna
+1,Ember,Top,K'Sante,,K'Sante|Rumble|Jax|Gnar|Renekton|Ornn|Gwen|Sion|Gragas|Ambessa|Aatrox|Jayce|Malphite|Kennen|Camille|Poppy
+1,Ember,Jungle,Maokai,,Poppy|Maokai|Vi|Xin Zhao|Wukong|Jarvan IV|Sejuani|Skarner|Trundle|Viego|Zyra|Ivern|Nocturne|Lee Sin|Gragas
+1,Ember,Mid,Azir,,Azir|Sylas|Ahri|Yone|Orianna|Taliyah|Akali|Syndra|LeBlanc|Viktor|Ryze|Aurora|Zoe|Galio|Cassiopeia|Jayce
+1,Ember,Bot,Varus,,Varus|Ashe|Ezreal|Kai'Sa|Xayah|Aphelios|Jhin|Zeri|Kalista|Jinx|Caitlyn|Lucian|Miss Fortune|Senna|Sivir
+1,Ember,Support,Nautilus,,Nautilus|Alistar|Rell|Rakan|Leona|Braum|Poppy|Tahm Kench|Renata Glasc|Nami|Lulu|Karma|Thresh|Maokai|Bard|Senna
+2,Northstar,Top,Gnar,,Renekton|Gnar|K'Sante|Rumble|Camille|Aatrox|Sion|Ornn|Gragas|Jax|Jayce|Gwen|Kennen|Poppy|Ambessa|Malphite
+2,Northstar,Jungle,Wukong,,Vi|Sejuani|Maokai|Wukong|Nocturne|Viego|Lee Sin|Jarvan IV|Xin Zhao|Skarner|Trundle|Gragas|Ivern|Poppy|Zyra
+2,Northstar,Mid,Ahri,,Orianna|Ahri|Taliyah|Azir|Viktor|Zoe|Syndra|Ryze|Sylas|Akali|LeBlanc|Galio|Aurora|Yone|Jayce|Cassiopeia
+2,Northstar,Bot,Ezreal,,Ezreal|Kai'Sa|Jinx|Caitlyn|Varus|Ashe|Jhin|Aphelios|Zeri|Xayah|Lucian|Kalista|Sivir|Miss Fortune|Senna
+2,Northstar,Support,Leona,,Rakan|Leona|Thresh|Nautilus|Renata Glasc|Braum|Alistar|Rell|Poppy|Nami|Bard|Karma|Lulu|Tahm Kench|Maokai|Senna
+2,Ember,Top,Rumble,,K'Sante|Rumble|Jax|Gnar|Renekton|Ornn|Gwen|Sion|Gragas|Ambessa|Aatrox|Jayce|Malphite|Kennen|Camille|Poppy
+2,Ember,Jungle,Xin Zhao,,Poppy|Maokai|Vi|Xin Zhao|Wukong|Jarvan IV|Sejuani|Skarner|Trundle|Viego|Zyra|Ivern|Nocturne|Lee Sin|Gragas
+2,Ember,Mid,Sylas,,Azir|Sylas|Ahri|Yone|Orianna|Taliyah|Akali|Syndra|LeBlanc|Viktor|Ryze|Aurora|Zoe|Galio|Cassiopeia|Jayce
+2,Ember,Bot,Ashe,,Varus|Ashe|Ezreal|Kai'Sa|Xayah|Aphelios|Jhin|Zeri|Kalista|Jinx|Caitlyn|Lucian|Miss Fortune|Senna|Sivir
+2,Ember,Support,Alistar,,Nautilus|Alistar|Rell|Rakan|Leona|Braum|Poppy|Tahm Kench|Renata Glasc|Nami|Lulu|Karma|Thresh|Maokai|Bard|Senna
+3,Northstar,Top,Camille,Poppy,Renekton|Gnar|K'Sante|Rumble|Camille|Aatrox|Sion|Ornn|Gragas|Jax|Jayce|Gwen|Kennen|Poppy|Ambessa|Malphite
+3,Northstar,Jungle,Sejuani,,Vi|Sejuani|Maokai|Wukong|Nocturne|Viego|Lee Sin|Jarvan IV|Xin Zhao|Skarner|Trundle|Gragas|Ivern|Poppy|Zyra
+3,Northstar,Mid,Taliyah,,Orianna|Ahri|Taliyah|Azir|Viktor|Zoe|Syndra|Ryze|Sylas|Akali|LeBlanc|Galio|Aurora|Yone|Jayce|Cassiopeia
+3,Northstar,Bot,Jinx,,Ezreal|Kai'Sa|Jinx|Caitlyn|Varus|Ashe|Jhin|Aphelios|Zeri|Xayah|Lucian|Kalista|Sivir|Miss Fortune|Senna
+3,Northstar,Support,Thresh,,Rakan|Leona|Thresh|Nautilus|Renata Glasc|Braum|Alistar|Rell|Poppy|Nami|Bard|Karma|Lulu|Tahm Kench|Maokai|Senna
+3,Ember,Top,Jax,,K'Sante|Rumble|Jax|Gnar|Renekton|Ornn|Gwen|Sion|Gragas|Ambessa|Aatrox|Jayce|Malphite|Kennen|Camille|Poppy
+3,Ember,Jungle,Jarvan IV,,Poppy|Maokai|Vi|Xin Zhao|Wukong|Jarvan IV|Sejuani|Skarner|Trundle|Viego|Zyra|Ivern|Nocturne|Lee Sin|Gragas
+3,Ember,Mid,Yone,,Azir|Sylas|Ahri|Yone|Orianna|Taliyah|Akali|Syndra|LeBlanc|Viktor|Ryze|Aurora|Zoe|Galio|Cassiopeia|Jayce
+3,Ember,Bot,Xayah,,Varus|Ashe|Ezreal|Kai'Sa|Xayah|Aphelios|Jhin|Zeri|Kalista|Jinx|Caitlyn|Lucian|Miss Fortune|Senna|Sivir
+3,Ember,Support,Rell,,Nautilus|Alistar|Rell|Rakan|Leona|Braum|Poppy|Tahm Kench|Renata Glasc|Nami|Lulu|Karma|Thresh|Maokai|Bard|Senna
+4,Northstar,Top,Aatrox,,Renekton|Gnar|K'Sante|Rumble|Camille|Aatrox|Sion|Ornn|Gragas|Jax|Jayce|Gwen|Kennen|Poppy|Ambessa|Malphite
+4,Northstar,Jungle,Nocturne,,Vi|Sejuani|Maokai|Wukong|Nocturne|Viego|Lee Sin|Jarvan IV|Xin Zhao|Skarner|Trundle|Gragas|Ivern|Poppy|Zyra
+4,Northstar,Mid,Viktor,,Orianna|Ahri|Taliyah|Azir|Viktor|Zoe|Syndra|Ryze|Sylas|Akali|LeBlanc|Galio|Aurora|Yone|Jayce|Cassiopeia
+4,Northstar,Bot,Caitlyn,,Ezreal|Kai'Sa|Jinx|Caitlyn|Varus|Ashe|Jhin|Aphelios|Zeri|Xayah|Lucian|Kalista|Sivir|Miss Fortune|Senna
+4,Northstar,Support,Renata Glasc,,Rakan|Leona|Thresh|Nautilus|Renata Glasc|Braum|Alistar|Rell|Poppy|Nami|Bard|Karma|Lulu|Tahm Kench|Maokai|Senna
+4,Ember,Top,Ornn,,K'Sante|Rumble|Jax|Gnar|Renekton|Ornn|Gwen|Sion|Gragas|Ambessa|Aatrox|Jayce|Malphite|Kennen|Camille|Poppy
+4,Ember,Jungle,Poppy,,Poppy|Maokai|Vi|Xin Zhao|Wukong|Jarvan IV|Sejuani|Skarner|Trundle|Viego|Zyra|Ivern|Nocturne|Lee Sin|Gragas
+4,Ember,Mid,Akali,,Azir|Sylas|Ahri|Yone|Orianna|Taliyah|Akali|Syndra|LeBlanc|Viktor|Ryze|Aurora|Zoe|Galio|Cassiopeia|Jayce
+4,Ember,Bot,Aphelios,,Varus|Ashe|Ezreal|Kai'Sa|Xayah|Aphelios|Jhin|Zeri|Kalista|Jinx|Caitlyn|Lucian|Miss Fortune|Senna|Sivir
+4,Ember,Support,Tahm Kench,,Nautilus|Alistar|Rell|Rakan|Leona|Braum|Poppy|Tahm Kench|Renata Glasc|Nami|Lulu|Karma|Thresh|Maokai|Bard|Senna
+5,Northstar,Top,Sion,,Renekton|Gnar|K'Sante|Rumble|Camille|Aatrox|Sion|Ornn|Gragas|Jax|Jayce|Gwen|Kennen|Poppy|Ambessa|Malphite
+5,Northstar,Jungle,Viego,,Vi|Sejuani|Maokai|Wukong|Nocturne|Viego|Lee Sin|Jarvan IV|Xin Zhao|Skarner|Trundle|Gragas|Ivern|Poppy|Zyra
+5,Northstar,Mid,Zoe,,Orianna|Ahri|Taliyah|Azir|Viktor|Zoe|Syndra|Ryze|Sylas|Akali|LeBlanc|Galio|Aurora|Yone|Jayce|Cassiopeia
+5,Northstar,Bot,Jhin,,Ezreal|Kai'Sa|Jinx|Caitlyn|Varus|Ashe|Jhin|Aphelios|Zeri|Xayah|Lucian|Kalista|Sivir|Miss Fortune|Senna
+5,Northstar,Support,Braum,,Rakan|Leona|Thresh|Nautilus|Renata Glasc|Braum|Alistar|Rell|Poppy|Nami|Bard|Karma|Lulu|Tahm Kench|Maokai|Senna
+5,Ember,Top,Gwen,,K'Sante|Rumble|Jax|Gnar|Renekton|Ornn|Gwen|Sion|Gragas|Ambessa|Aatrox|Jayce|Malphite|Kennen|Camille|Poppy
+5,Ember,Jungle,Skarner,,Poppy|Maokai|Vi|Xin Zhao|Wukong|Jarvan IV|Sejuani|Skarner|Trundle|Viego|Zyra|Ivern|Nocturne|Lee Sin|Gragas
+5,Ember,Mid,Syndra,,Azir|Sylas|Ahri|Yone|Orianna|Taliyah|Akali|Syndra|LeBlanc|Viktor|Ryze|Aurora|Zoe|Galio|Cassiopeia|Jayce
+5,Ember,Bot,Zeri,,Varus|Ashe|Ezreal|Kai'Sa|Xayah|Aphelios|Jhin|Zeri|Kalista|Jinx|Caitlyn|Lucian|Miss Fortune|Senna|Sivir
+5,Ember,Support,Nami,,Nautilus|Alistar|Rell|Rakan|Leona|Braum|Poppy|Tahm Kench|Renata Glasc|Nami|Lulu|Karma|Thresh|Maokai|Bard|Senna

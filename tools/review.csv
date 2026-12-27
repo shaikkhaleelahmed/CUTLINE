@@ -1,0 +1,21 @@
+game,team,role,champion,bans,alternatives
+1,Northstar,Top,Gnar,Poppy,
+1,Northstar,Jungle,Vi,,
+1,Northstar,Mid,Ahri,,
+1,Northstar,Bot,Xayah,,
+1,Northstar,Support,Rakan,,
+1,Ember,Top,Ornn,,
+1,Ember,Jungle,Maokai,,
+1,Ember,Mid,Azir,,
+1,Ember,Bot,Jinx,,
+1,Ember,Support,Braum,,
+2,Northstar,Top,Jax,Rell,
+2,Northstar,Jungle,Wukong,,
+2,Northstar,Mid,Ryze,,
+2,Northstar,Bot,Kai'Sa,,
+2,Northstar,Support,Poppy,,
+2,Ember,Top,Sion,,
+2,Ember,Jungle,Vi,,Gragas|Lee Sin
+2,Ember,Mid,Akali,,
+2,Ember,Bot,Ashe,,
+2,Ember,Support,Rell,,Gragas|Vi

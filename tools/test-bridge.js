@@ -1,0 +1,22 @@
+/* Verify the model-to-spreadsheet bridge without a browser or dependencies. */
+'use strict';
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const fs = require('node:fs');
+const Coach = require('../engine/coach.js');
+const data = require('../engine/data.js');
+const plan = Coach.create(data).analyze({game:3,bans:['Poppy']});
+const csv = Coach.toCSV(plan,data.series,data);
+const fixture = fs.readFileSync(path.join(__dirname,'plan.csv'),'utf8');
+assert.equal(csv.replace(/\r\n/g,'\n'),fixture.replace(/\r\n/g,'\n'));
+assert.equal(csv.trim().split('\r\n').length,51);
+assert.ok(!csv.includes('SIM-') && !csv.includes(data.history[0].opponent));
+const renamed = {...data,us:'=Calculation()',them:'South, "Blue"'};
+const edited = JSON.parse(JSON.stringify(data.series));
+edited[0].bans=['Zoe','Gwen'];
+const quoted = Coach.toCSV(plan,edited,renamed);
+assert.ok(quoted.includes("1,'=Calculation(),Top,Renekton,Zoe|Gwen,"));
+assert.ok(quoted.includes('1,"South, ""Blue""",Top,'));
+assert.ok(quoted.includes('3,\'=Calculation(),Top,Camille,Poppy,'));
+assert.equal(quoted.split('Zoe|Gwen,').length,2);
+console.log('PASS | The sample matches all 50 exported picks. Quoting, ban placement and history exclusion passed.');
